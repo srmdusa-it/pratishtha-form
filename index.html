@@ -1,306 +1,215 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=EB+Garamond:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<title>Samuhik Pratishtha Request Form · Shrimad Rajchandra Ashram, USA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-body {
-  min-height:100vh;
-  background-color:#f5f0e8;
-  font-family:'Cormorant Garamond',Georgia,serif;
-  overflow-x:hidden;
-  -webkit-text-size-adjust:100%;
-  text-size-adjust:100%;
-}
-.page { max-width:700px; margin:0 auto; padding:16px 12px 48px; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #2a0808; color: #fbf3e6; font-family: Inter, system-ui, sans-serif; }
+  a { color: #f0c987; } a:hover { color: #ffffff; }
+  .page { min-height: 100vh; position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 30%, #6a1818 0%, #4a1010 40%, #2a0808 100%); }
+  .rays { position: absolute; left: 50%; top: -200px; width: 1600px; height: 1300px; margin-left: -800px; pointer-events: none;
+    background: repeating-conic-gradient(from 0deg at 50% 30%, rgba(240,201,135,.07) 0deg 3deg, rgba(240,201,135,0) 3deg 12deg);
+    -webkit-mask-image: radial-gradient(circle at 50% 30%, #000 0%, transparent 60%); mask-image: radial-gradient(circle at 50% 30%, #000 0%, transparent 60%); }
+  .spark { position: absolute; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(255,220,150,.95), rgba(255,220,150,0) 70%); }
 
-/* Announcement */
-.announcement-wrap {
-  margin-bottom:16px;
-  border-radius:12px;
-  border:2px solid #D4AF37;
-  overflow:hidden;
-  box-shadow:0 8px 48px rgba(100,60,0,0.45), 0 0 20px rgba(212,175,55,0.2);
-}
-.ann-body {
-  background:linear-gradient(160deg,#c66a10 0%,#9a4e0a 55%,#7a3a08 100%);
-  padding:24px 16px;
-  position:relative;
-}
-.ann-lbar { position:absolute; top:0; left:0; width:4px; height:100%; background:linear-gradient(to bottom,transparent,#D4AF37,rgba(212,175,55,0.35),transparent); }
-.ann-rbar { position:absolute; top:0; right:0; width:4px; height:100%; background:linear-gradient(to bottom,transparent,#D4AF37,rgba(212,175,55,0.35),transparent); }
-.ann-portrait-wrap { display:flex; justify-content:center; margin-bottom:16px; position:relative; z-index:1; }
-.ann-portrait-frame { width:110px; height:110px; border-radius:50%; border:2px solid #ffffff; padding:4px; background:rgba(255,255,255,0.12); position:relative; box-shadow:0 0 0 1px rgba(255,255,255,0.3),0 0 28px rgba(255,255,255,0.2); flex-shrink:0; }
-.ann-portrait-inner { width:100%; height:100%; border-radius:50%; overflow:hidden; background:#8c4a0a; }
-.ann-portrait-inner img { width:100%; height:100%; object-fit:cover; object-position:center top; border-radius:50%; display:block; }
-.ann-pring  { position:absolute; inset:-8px;  border-radius:50%; border:0.5px solid rgba(212,175,55,0.4); }
-.ann-pring2 { position:absolute; inset:-16px; border-radius:50%; border:0.5px solid rgba(212,175,55,0.2); }
-@keyframes spin { 0%{transform:rotate(0deg)} 100%{transform:rotate(360deg)} }
-.ann-phalo { position:absolute; inset:-20px; border-radius:50%; border:1px dashed rgba(212,175,55,0.3); animation:spin 12s linear infinite; }
-.ann-headline { font-family:'Cinzel',serif; font-size:15px; font-weight:600; color:#ffffff; text-align:center; line-height:1.5; letter-spacing:.03em; margin-bottom:14px; position:relative; z-index:1; }
-.ann-headline em { font-style:normal; color:#ffffff; }
-.ann-div { display:flex; align-items:center; gap:10px; margin:0 auto 14px; max-width:260px; position:relative; z-index:1; }
-.ann-div-line { flex:1; height:.5px; background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent); }
-.ann-bodytext { font-family:'EB Garamond',serif; font-size:15px; color:#ffffff; text-align:center; line-height:1.75; margin-bottom:14px; position:relative; z-index:1; }
-.ann-bodytext strong { color:#ffffff; font-weight:600; }
-.ann-cta { font-family:'Cormorant Garamond',serif; font-size:14px; font-style:italic; color:#ffffff; text-align:center; line-height:1.7; position:relative; z-index:1; }
-.ann-cta strong { color:#ffffff; font-style:normal; font-weight:600; }
-.ann-bot-bar { background:linear-gradient(90deg,#7a3a08,#c66a10,#7a3a08); height:3px; }
+  .hero { position: relative; padding: 40px 24px 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .logo-tile { background: #ffffff; border-radius: 6px; padding: 8px 12px; }
+  .logo-tile img { height: 28px; width: auto; display: block; }
+  .kicker { margin: 44px 0 0; font: italic 500 30px/36px 'Cormorant Garamond', Georgia, serif; color: #f0c987; }
+  h1 { margin: 4px 0 0; font: 600 76px/80px 'Cormorant Garamond', Georgia, serif; color: #f0c987; text-shadow: 0 0 30px rgba(240,201,135,.35); }
+  .place { margin: 10px 0 0; font: 600 13px/18px Inter, sans-serif; letter-spacing: .26em; text-transform: uppercase; }
+  .frame-outer { margin-top: 32px; width: 640px; max-width: 100%; padding: 10px; border: 1px solid #c99a3e; border-radius: 330px 330px 22px 22px; }
+  .frame-inner { border: 1px solid rgba(201,154,62,.5); border-radius: 320px 320px 14px 14px; padding: 6px; }
+  .frame-inner img { width: 100%; aspect-ratio: 874 / 855; object-fit: cover; display: block; border-radius: 312px 312px 10px 10px; box-shadow: 0 0 60px rgba(240,201,135,.25); }
+  .lotus { display: flex; align-items: center; gap: 14px; margin-top: 28px; }
+  .lotus span { width: 150px; height: 1px; }
+  .dates { margin-top: 24px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 28px; font: 500 15px/22px Inter, sans-serif; letter-spacing: .18em; text-transform: uppercase; }
+  .intro { margin: 22px 0 0; max-width: 600px; font: italic 500 22px/32px 'Cormorant Garamond', Georgia, serif; }
 
-/* Hero Banner */
-.hero-banner {
-  border-radius:14px 14px 0 0;
-  border:2px solid #D4AF37;
-  border-bottom:none;
-  box-shadow:0 0 30px rgba(100,60,0,.4);
-  background:linear-gradient(135deg,#c66a10 0%,#9a4e0a 50%,#7a3a08 100%);
-  padding:24px 16px;
-  text-align:center;
-}
-.banner-title { font-family:'Cinzel',serif; font-size:18px; font-weight:600; color:#ffffff; letter-spacing:.05em; line-height:1.4; margin-bottom:4px; text-shadow:0 2px 12px rgba(0,0,0,0.3); text-transform:uppercase; }
-.banner-sub { font-family:'Cinzel',serif; font-size:18px; font-weight:600; color:#ffffff; letter-spacing:.04em; text-transform:uppercase; }
+  main { position: relative; max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+  .card { background: rgba(42,8,8,.7); border: 1px solid #c99a3e; border-radius: 16px; padding: 10px; }
+  .card-inner { border: 1px solid rgba(201,154,62,.45); border-radius: 10px; padding: 36px 34px 40px; display: flex; flex-direction: column; gap: 22px; }
+  h2 { margin: 0; text-align: center; font: 600 36px/42px 'Cormorant Garamond', Georgia, serif; color: #f0c987; }
+  .lbl { display: block; font: 600 12px/16px Inter, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #f0c987; margin-bottom: 8px; }
+  .inp { width: 100%; height: 48px; padding: 0 14px; border: 1px solid #c99a3e; border-radius: 6px; background: #fbf3e6; font: 400 16px/24px Inter, system-ui, sans-serif; color: #4a1010; }
+  .inp:focus { outline: 2px solid #f0c987; outline-offset: 2px; }
+  .inp::placeholder { color: #8f6f5f; }
+  select.inp { appearance: none; -webkit-appearance: none; padding-right: 40px; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%234a1010' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 14px center; }
+  .row { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+  .row3 { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+  fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+  legend { padding: 0; }
+  .rads { display: flex; gap: 10px; }
+  .rad { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; height: 48px; border: 1px solid #c99a3e; border-radius: 6px; background: #fbf3e6; font: 500 16px Inter, sans-serif; color: #4a1010; cursor: pointer; }
+  .rad input { accent-color: #7a1c1c; width: 18px; height: 18px; margin: 0; }
+  .submit { margin-top: 8px; height: 56px; border: 0; border-radius: 6px; background: linear-gradient(90deg, #b8862f, #f0c987, #b8862f); color: #2a0808; font: 600 15px/24px Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; cursor: pointer; }
+  .field-err { display: none; margin-top: 6px; font: 500 13px/18px Inter, sans-serif; color: #ffd9a8; }
+  .submit:disabled { opacity: .65; cursor: not-allowed; }
+  .msg { display: none; padding: 16px 20px; border-radius: 8px; text-align: center; font: 500 15px/22px Inter, sans-serif; }
+  .msg.success { display: block; background: rgba(240,201,135,.15); border: 1px solid #f0c987; color: #ffffff; }
+  .msg.error { display: block; background: rgba(255,255,255,.08); border: 1px solid rgba(251,243,230,.5); color: #ffffff; }
+  .mission { margin: 36px 0 0; text-align: center; font: italic 500 20px/28px 'Cormorant Garamond', serif; }
+  .site { margin: 6px 0 0; text-align: center; font: 500 14px/20px Inter, sans-serif; }
 
-/* Divider */
-.div-bar { display:flex; align-items:center; gap:10px; padding:7px 12px; background:linear-gradient(90deg,#7a3a08,#c66a10,#7a3a08); border-left:2px solid #D4AF37; border-right:2px solid #D4AF37; }
-.div-line { flex:1; height:.5px; background:linear-gradient(90deg,transparent,#ffffff,transparent); }
-
-/* Form Card */
-.form-card {
-  background:linear-gradient(170deg,#c66a10 0%,#9a4e0a 55%,#7a3a08 100%);
-  border:2px solid #D4AF37;
-  border-top:none;
-  border-radius:0 0 14px 14px;
-  padding:24px 16px 36px;
-  position:relative;
-  overflow:hidden;
-  box-shadow:0 10px 50px rgba(100,60,0,.45), 0 0 20px rgba(212,175,55,0.2);
-}
-.fc-lbar { position:absolute; top:0; left:0; width:4px; height:100%; background:linear-gradient(to bottom,transparent,#D4AF37,rgba(212,175,55,.35),transparent); }
-.fc-rbar { position:absolute; top:0; right:0; width:4px; height:100%; background:linear-gradient(to bottom,transparent,#D4AF37,rgba(212,175,55,.35),transparent); }
-.profile-wrap { display:flex; flex-direction:column; align-items:center; margin-bottom:20px; position:relative; z-index:1; }
-.form-subtitle { font-family:'Cinzel',serif; font-size:15px; letter-spacing:.12em; color:#ffffff; text-align:center; text-transform:uppercase; margin-bottom:5px; }
-.form-desc { font-family:'EB Garamond',serif; font-size:14px; color:#ffffff; text-align:center; font-style:italic; }
-
-/* Fields */
-.field-group { margin-bottom:16px; position:relative; z-index:1; }
-.field-label { display:block; font-family:'Cinzel',serif; font-size:10px; letter-spacing:.1em; color:#ffffff; text-transform:uppercase; margin-bottom:6px; }
-.field-input { width:100%; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.45); border-radius:4px; padding:12px 14px; font-family:'Cormorant Garamond',serif; font-size:16px; color:#ffffff; outline:none; transition:border-color .25s,background .25s; resize:none; -webkit-appearance:none; appearance:none; }
-.field-input::placeholder { color:rgba(255,255,255,.35); font-style:italic; }
-.field-input:focus { border-color:#ffffff; background:rgba(255,255,255,.12); }
-select.field-input { cursor:pointer; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23ffffff' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 14px center; padding-right:38px; }
-select.field-input option { background:#8c4a0a; color:#ffffff; }
-.fields-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-.fields-row-3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; }
-.checkbox-group { display:flex; gap:24px; align-items:center; margin-top:6px; flex-wrap:wrap; }
-.checkbox-label { display:flex; align-items:center; gap:10px; cursor:pointer; padding:4px 0; }
-.checkbox-label input[type="radio"] { appearance:none; -webkit-appearance:none; width:22px; height:22px; border-radius:50%; border:1px solid rgba(255,255,255,.55); background:rgba(255,255,255,.08); cursor:pointer; flex-shrink:0; transition:all .2s; position:relative; }
-.checkbox-label input[type="radio"]:checked { border-color:#ffffff; background:rgba(255,255,255,.2); }
-.checkbox-label input[type="radio"]:checked::after { content:''; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:10px; height:10px; border-radius:50%; background:#ffffff; }
-.checkbox-text { font-family:'Cormorant Garamond',serif; font-size:17px; color:#ffffff; }
-.submit-wrap { position:relative; z-index:1; margin-top:12px; display:flex; justify-content:center; }
-.submit-btn { padding:14px 40px; background:rgba(255,255,255,.15); border:1.5px solid #ffffff; border-radius:4px; font-family:'Cinzel',serif; font-size:12px; letter-spacing:.22em; color:#ffffff; cursor:pointer; text-transform:uppercase; transition:all .3s; touch-action:manipulation; min-height:48px; }
-.submit-btn:hover { background:rgba(255,255,255,.28); box-shadow:0 0 30px rgba(255,255,255,.2); }
-.submit-btn:disabled { opacity:0.6; cursor:not-allowed; }
-.form-message { display:none; margin-top:16px; padding:14px 16px; border-radius:6px; text-align:center; font-family:'Cinzel',serif; font-size:11px; letter-spacing:.1em; position:relative; z-index:1; }
-.form-message.success { background:rgba(255,255,255,.15); border:1px solid #ffffff; color:#ffffff; }
-.form-message.error { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.4); color:#ffffff; }
-
-@media(max-width:480px) {
-  .fields-row { grid-template-columns:1fr; }
-  .fields-row-3 { grid-template-columns:1fr 1fr; }
-}
+  @media (max-width: 600px) {
+    .kicker { font-size: 24px; line-height: 30px; margin-top: 32px; }
+    h1 { font-size: 48px; line-height: 54px; }
+    .card-inner { padding: 28px 18px 32px; }
+    .intro { font-size: 20px; line-height: 30px; }
+  }
 </style>
 </head>
 <body>
 <div class="page">
+  <div class="rays" aria-hidden="true"></div>
+  <div aria-hidden="true">
+    <span class="spark" style="left:12%;top:8%;width:8px;height:8px"></span>
+    <span class="spark" style="left:20%;top:22%;width:5px;height:5px"></span>
+    <span class="spark" style="left:30%;top:12%;width:10px;height:10px"></span>
+    <span class="spark" style="left:40%;top:4%;width:6px;height:6px"></span>
+    <span class="spark" style="left:60%;top:6%;width:7px;height:7px"></span>
+    <span class="spark" style="left:70%;top:14%;width:10px;height:10px"></span>
+    <span class="spark" style="left:80%;top:24%;width:6px;height:6px"></span>
+    <span class="spark" style="left:88%;top:10%;width:8px;height:8px"></span>
+    <span class="spark" style="left:6%;top:30%;width:6px;height:6px"></span>
+    <span class="spark" style="left:94%;top:34%;width:7px;height:7px"></span>
+    <span class="spark" style="left:16%;top:44%;width:5px;height:5px"></span>
+    <span class="spark" style="left:84%;top:46%;width:6px;height:6px"></span>
+    <span class="spark" style="left:25%;top:60%;width:4px;height:4px"></span>
+    <span class="spark" style="left:75%;top:62%;width:5px;height:5px"></span>
+  </div>
 
-  <!-- Announcement -->
-  <div class="announcement-wrap">
-    <div class="ann-body">
-      <div class="ann-lbar"></div>
-      <div class="ann-rbar"></div>
-      <div class="ann-portrait-wrap">
-        <div class="ann-portrait-frame">
-          <div class="ann-portrait-inner">
-            <img src="https://i.imgur.com/noxJd6T.jpeg" alt="Param Krupalu Dev" referrerpolicy="no-referrer" loading="eager">
-          </div>
-          <div class="ann-pring"></div>
-          <div class="ann-pring2"></div>
-          <div class="ann-phalo"></div>
+  <section class="hero">
+    <div class="logo-tile"><img src="assets/srmd-logo.png" alt="Shrimad Rajchandra Mission Dharampur"></div>
+    <p class="kicker">Receive the grace of</p>
+    <h1>Samuhik Pratishtha</h1>
+    <p class="place">Shrimad Rajchandra Ashram, USA</p>
+
+    <div class="frame-outer">
+      <div class="frame-inner">
+        <img src="assets/pratishtha-ceremony.jpg" alt="Pujya Gurudevshri performing a Samuhik Pratishtha ceremony before a joyful congregation">
+      </div>
+    </div>
+    <div class="lotus" aria-hidden="true">
+      <span style="background:linear-gradient(90deg,rgba(201,154,62,0),#c99a3e)"></span>
+      <svg width="34" height="24" viewBox="0 0 34 24" fill="none" stroke="#f0c987" stroke-width="1.2"><path d="M17 3c3 4 3 10 0 15-3-5-3-11 0-15Z"/><path d="M17 18c-3-6-8-8-12-7 1 4 6 7 12 7Zm0 0c3-6 8-8 12-7-1 4-6 7-12 7Z"/><path d="M5 21h24"/></svg>
+      <span style="background:linear-gradient(90deg,#c99a3e,rgba(201,154,62,0))"></span>
+    </div>
+    <div class="dates">
+      <span>Gurudevshri's visit · June 29 – July 12</span>
+      <span style="color:#f0c987">Request by Saturday, April 30</span>
+    </div>
+    <p class="intro">We all are eagerly awaiting the divine arrival of Pujya Gurudevshri in the US! There may be a blessed opportunity for Northeast mumukshus to receive the grace of Pratishtha.</p>
+  </section>
+
+  <main>
+    <div class="card">
+      <form class="card-inner" id="pratishtha-form" novalidate>
+        <h2>Pratishtha Request Form</h2>
+        <div><label class="lbl" for="f-name">Full name</label><input id="f-name" class="inp" type="text" autocomplete="name" placeholder="Enter your full name" required></div>
+        <div class="row">
+          <div><label class="lbl" for="f-email">Email</label><input id="f-email" class="inp" type="email" autocomplete="email" placeholder="your@email.com" oninput="validateEmail(this)" required><div id="email-error" class="field-err">Please enter a valid email address.</div></div>
+          <div><label class="lbl" for="f-phone">Phone</label><input id="f-phone" class="inp" type="tel" autocomplete="tel" placeholder="(000) 000-0000" maxlength="14" oninput="formatPhone(this)" required></div>
         </div>
-      </div>
-      <div class="ann-headline">We all are <em>eagerly awaiting</em><br>the divine arrival of Pujya Gurudevshri in the US!</div>
-      <div class="ann-div"><div class="ann-div-line"></div><div class="ann-div-line"></div></div>
-      <div class="ann-bodytext">During Pujya Gurudevshri's visit from <strong>Monday, June 29</strong> to <strong>Sunday, July 12,</strong> there may be a blessed opportunity for <strong>Northeast mumukshus</strong> to receive the grace of Pratishtha.</div>
-      <div class="ann-cta">If you are interested, please fill out this<br><strong>Request Form</strong> by <strong>Saturday, April 30th</strong></div>
+        <div><label class="lbl" for="f-address">Street address</label><input id="f-address" class="inp" type="text" autocomplete="street-address" placeholder="House / flat no., street name" required></div>
+        <div class="row row3">
+          <div><label class="lbl" for="f-city">City</label><input id="f-city" class="inp" type="text" autocomplete="address-level2" placeholder="City" required></div>
+          <div><label class="lbl" for="f-state">State</label><input id="f-state" class="inp" type="text" autocomplete="address-level1" placeholder="State" required></div>
+          <div><label class="lbl" for="f-postal">Zip code</label><input id="f-postal" class="inp" type="text" autocomplete="postal-code" inputmode="numeric" placeholder="Zip code" required></div>
+        </div>
+        <div class="row">
+          <fieldset>
+            <legend class="lbl">First-time Pratishtha?</legend>
+            <div class="rads">
+              <label class="rad"><input type="radio" name="first_time" value="Yes" required>Yes</label>
+              <label class="rad"><input type="radio" name="first_time" value="No">No</label>
+            </div>
+          </fieldset>
+          <div>
+            <label class="lbl" for="f-center">Mission center</label>
+            <select id="f-center" class="inp" required>
+              <option value="">Choose your center</option>
+              <option>Atlanta</option><option>Boston</option><option>Cherry Hill, NJ</option><option>Edison, NJ</option><option>Long Island, NY</option><option>New York, NY - Youth Group</option><option>Newark, DE</option><option>Parsippany, NJ</option><option>Philadelphia, PA</option><option>Princeton, NJ</option><option>Queens, NY</option><option>Rutherford, NJ</option><option>Tampa, FL</option><option>Washington, D.C.</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="submit" id="submit-btn">Submit request</button>
+        <div class="msg" id="form-message" role="status" aria-live="polite"></div>
+      </form>
     </div>
-    <div class="ann-bot-bar"></div>
-  </div>
-
-  <!-- Hero Banner -->
-  <div class="hero-banner">
-    <div class="banner-title">Samuhik Pratishtha</div>
-    <div class="banner-title" style="font-size:18px;margin-bottom:6px;">at</div>
-    <div class="banner-sub">Shrimad Rajchandra Ashram, USA</div>
-  </div>
-
-  <div class="div-bar"><div class="div-line"></div><div class="div-line"></div></div>
-
-  <!-- Form Card -->
-  <div class="form-card">
-    <div class="fc-lbar"></div>
-    <div class="fc-rbar"></div>
-    <div class="profile-wrap">
-      <div class="form-subtitle">Pratishtha Request Form</div>
-      <div class="form-desc">Please fill in your details below</div>
-    </div>
-
-    <div class="field-group">
-      <label class="field-label">Full Name *</label>
-      <input type="text" id="f-name" class="field-input" placeholder="Enter your full name">
-    </div>
-    <div class="fields-row">
-      <div class="field-group">
-        <label class="field-label">Email Address *</label>
-        <input type="email" id="f-email" class="field-input" placeholder="your@email.com" oninput="validateEmail(this)">
-        <div id="email-error" style="color:#ff6b6b;font-family:'Cinzel',serif;font-size:10px;letter-spacing:.08em;margin-top:5px;display:none;">Please enter a valid email (e.g. name@example.com)</div>
-      </div>
-      <div class="field-group">
-        <label class="field-label">Phone Number *</label>
-        <input type="tel" id="f-phone" class="field-input" placeholder="(000) 000-0000" maxlength="14" oninput="formatPhone(this)">
-      </div>
-    </div>
-    <div class="field-group">
-      <label class="field-label">Street Address *</label>
-      <input type="text" id="f-address" class="field-input" placeholder="House / Flat no., Street name">
-    </div>
-    <div class="fields-row-3">
-      <div class="field-group">
-        <label class="field-label">City *</label>
-        <input type="text" id="f-city" class="field-input" placeholder="City">
-      </div>
-      <div class="field-group">
-        <label class="field-label">State *</label>
-        <input type="text" id="f-state" class="field-input" placeholder="State">
-      </div>
-      <div class="field-group">
-        <label class="field-label">Zip Code *</label>
-        <input type="text" id="f-postal" class="field-input" placeholder="Zip Code">
-      </div>
-    </div>
-    <div class="field-group">
-      <label class="field-label">Is this request for a first time Pratishtha? *</label>
-      <div class="checkbox-group">
-        <label class="checkbox-label"><input type="radio" name="first_time" value="Yes"><span class="checkbox-text">Yes</span></label>
-        <label class="checkbox-label"><input type="radio" name="first_time" value="No"><span class="checkbox-text">No</span></label>
-      </div>
-    </div>
-    <div class="field-group">
-      <label class="field-label">Please Choose a Mission Center *</label>
-      <select id="f-center" class="field-input">
-        <option value="">— Select a center —</option>
-        <option value="Atlanta">Atlanta</option>
-        <option value="Boston">Boston</option>
-        <option value="Cherry Hill, NJ">Cherry Hill, NJ</option>
-        <option value="Edison, NJ">Edison, NJ</option>
-        <option value="Long Island, NY">Long Island, NY</option>
-        <option value="New York, NY - Youth Group">New York, NY - Youth Group</option>
-        <option value="Newark, DE">Newark, DE</option>
-        <option value="Parsippany, NJ">Parsippany, NJ</option>
-        <option value="Philadelphia, PA">Philadelphia, PA</option>
-        <option value="Princeton, NJ">Princeton, NJ</option>
-        <option value="Queens, NY">Queens, NY</option>
-        <option value="Rutherford, NJ">Rutherford, NJ</option>
-        <option value="Tampa, FL">Tampa, FL</option>
-        <option value="Washington, D.C.">Washington, D.C.</option>
-      </select>
-    </div>
-
-    <div class="submit-wrap">
-      <button class="submit-btn" id="submit-btn" onclick="submitForm()">Submit Request</button>
-    </div>
-    <div class="form-message" id="form-message"></div>
-  </div>
-
+    <p class="mission">Realise One's True Self and Serve Others Selflessly</p>
+    <p class="site"><a href="https://www.srmd.org">srmd.org</a></p>
+  </main>
 </div>
+
 <script>
-var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzHOkEASNolJFTE-fCEbzxxMFQjVF5weOh3MAK9Uhp0oViIAeApeNqdvCqw7e_YfUUV/exec";
+  var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzHOkEASNolJFTE-fCEbzxxMFQjVF5weOh3MAK9Uhp0oViIAeApeNqdvCqw7e_YfUUV/exec";
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function validateEmail(input) {
-  var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  var err = document.getElementById('email-error');
-  if(input.value.length > 0 && !emailRegex.test(input.value)) {
-    err.style.display = 'block';
-  } else {
-    err.style.display = 'none';
-  }
-}
-
-function formatPhone(input) {
-  var d = input.value.replace(/\D/g,'').substring(0,10);
-  if(d.length>=7) input.value='('+d.substring(0,3)+') '+d.substring(3,6)+'-'+d.substring(6);
-  else if(d.length>=4) input.value='('+d.substring(0,3)+') '+d.substring(3);
-  else if(d.length>0) input.value='('+d;
-  else input.value='';
-}
-
-function submitForm() {
-  var btn = document.getElementById('submit-btn');
-  var msg = document.getElementById('form-message');
-  var name = document.getElementById('f-name').value.trim();
-  var email = document.getElementById('f-email').value.trim();
-  var phone = document.getElementById('f-phone').value.trim();
-  var address = document.getElementById('f-address').value.trim();
-  var city = document.getElementById('f-city').value.trim();
-  var state = document.getElementById('f-state').value.trim();
-  var postal = document.getElementById('f-postal').value.trim();
-  var center = document.getElementById('f-center').value;
-  var firstTime = document.querySelector('input[name="first_time"]:checked');
-
-  var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  if(!name||!email||!phone||!address||!city||!state||!postal||!center||!firstTime||!emailRegex.test(email)){
-    msg.className='form-message error';
-    msg.style.display='block';
-    msg.textContent='Please fill in all required fields before submitting.';
-    if(email && !emailRegex.test(email)) document.getElementById('email-error').style.display='block';
-    return;
+  function validateEmail(input) {
+    document.getElementById('email-error').style.display =
+      (input.value.length > 0 && !EMAIL_RE.test(input.value)) ? 'block' : 'none';
   }
 
-  btn.disabled=true;
-  btn.textContent='Submitting...';
-  msg.style.display='none';
+  function formatPhone(input) {
+    var d = input.value.replace(/\D/g, '').substring(0, 10);
+    if (d.length >= 7) input.value = '(' + d.substring(0, 3) + ') ' + d.substring(3, 6) + '-' + d.substring(6);
+    else if (d.length >= 4) input.value = '(' + d.substring(0, 3) + ') ' + d.substring(3);
+    else if (d.length > 0) input.value = '(' + d;
+    else input.value = '';
+  }
 
-  var url = SCRIPT_URL
-    + '?name=' + encodeURIComponent(name)
-    + '&email=' + encodeURIComponent(email)
-    + '&phone=' + encodeURIComponent(phone)
-    + '&address=' + encodeURIComponent(address)
-    + '&city=' + encodeURIComponent(city)
-    + '&state=' + encodeURIComponent(state)
-    + '&postal=' + encodeURIComponent(postal)
-    + '&center=' + encodeURIComponent(center)
-    + '&firstTime=' + encodeURIComponent(firstTime.value);
+  document.getElementById('pratishtha-form').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = document.getElementById('submit-btn'), msg = document.getElementById('form-message');
+    var val = function (id) { return document.getElementById(id).value.trim(); };
+    var name = val('f-name'), email = val('f-email'), phone = val('f-phone'), address = val('f-address'),
+        city = val('f-city'), state = val('f-state'), postal = val('f-postal'), center = val('f-center');
+    var firstTime = document.querySelector('input[name="first_time"]:checked');
 
-  fetch(url, {method:'GET', mode:'no-cors'})
-  .then(function() {
-    btn.disabled=false;
-    btn.textContent='Request Submitted';
-    msg.className='form-message success';
-    msg.style.display='block';
-    msg.innerHTML='<div style="text-align:center;">Jai Prabhu! Your Pratishtha request has been received.<br>We will be in touch.</div>';
-    ['f-name','f-email','f-phone','f-address','f-city','f-state','f-postal','f-center'].forEach(function(id){ document.getElementById(id).value=''; });
-    document.querySelectorAll('input[name="first_time"]').forEach(function(r){ r.checked=false; });
-  })
-  .catch(function(err) {
-    btn.disabled=false;
-    btn.textContent='Submit Request';
-    msg.className='form-message error';
-    msg.style.display='block';
-    msg.textContent='Something went wrong: '+err.message;
+    if (!name || !email || !phone || !address || !city || !state || !postal || !center || !firstTime || !EMAIL_RE.test(email)) {
+      msg.className = 'msg error';
+      msg.textContent = 'Please fill in all required fields before submitting.';
+      if (email && !EMAIL_RE.test(email)) document.getElementById('email-error').style.display = 'block';
+      return;
+    }
+
+    btn.disabled = true; btn.textContent = 'Submitting…'; msg.className = 'msg';
+
+    // Same request as the current live form: a GET to the Apps Script with the fields as query parameters.
+    var url = SCRIPT_URL
+      + '?name=' + encodeURIComponent(name)
+      + '&email=' + encodeURIComponent(email)
+      + '&phone=' + encodeURIComponent(phone)
+      + '&address=' + encodeURIComponent(address)
+      + '&city=' + encodeURIComponent(city)
+      + '&state=' + encodeURIComponent(state)
+      + '&postal=' + encodeURIComponent(postal)
+      + '&center=' + encodeURIComponent(center)
+      + '&firstTime=' + encodeURIComponent(firstTime.value);
+
+    fetch(url, { method: 'GET', mode: 'no-cors' })
+    .then(function () {
+      btn.disabled = false;
+      btn.textContent = 'Request Submitted';
+      msg.className = 'msg success';
+      msg.innerHTML = 'Jai Prabhu! Your Pratishtha request has been received.<br>We will be in touch.';
+      ['f-name', 'f-email', 'f-phone', 'f-address', 'f-city', 'f-state', 'f-postal', 'f-center'].forEach(function (id) { document.getElementById(id).value = ''; });
+      document.querySelectorAll('input[name="first_time"]').forEach(function (r) { r.checked = false; });
+    })
+    .catch(function (err) {
+      btn.disabled = false; btn.textContent = 'Submit request';
+      msg.className = 'msg error';
+      msg.textContent = 'Something went wrong: ' + err.message;
+    });
   });
-}
 </script>
 </body>
 </html>
