@@ -18,8 +18,8 @@
   .spark { position: absolute; border-radius: 50%; pointer-events: none; background: radial-gradient(circle, rgba(255,220,150,.95), rgba(255,220,150,0) 70%); }
 
   .hero { position: relative; padding: 40px 24px 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
-  .logo-tile { background: #ffffff; border-radius: 6px; padding: 8px 12px; }
-  .logo-tile img { height: 28px; width: auto; display: block; }
+  .logo-tile { background: #f3e8d6; border-radius: 8px; padding: 10px 16px; }
+  .logo-tile img { height: 44px; width: auto; display: block; }
   .kicker { margin: 44px 0 0; font: italic 500 30px/36px 'Cormorant Garamond', Georgia, serif; color: #f0c987; }
   h1 { margin: 4px 0 0; font: 600 76px/80px 'Cormorant Garamond', Georgia, serif; color: #f0c987; text-shadow: 0 0 30px rgba(240,201,135,.35); }
   .place { margin: 10px 0 0; font: 600 13px/18px Inter, sans-serif; letter-spacing: .26em; text-transform: uppercase; }
@@ -34,16 +34,19 @@
   .date-value { margin: 0; font: 600 30px/36px 'Cormorant Garamond', Georgia, serif; letter-spacing: .02em; text-transform: none; color: #f0c987; }
   .form-head { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; }
   .form-head h2 { margin-bottom: 10px; }
-  .intro { margin: 22px 0 0; max-width: 600px; font: italic 500 22px/32px 'Cormorant Garamond', Georgia, serif; }
+  .intro { margin: 22px 0 0; max-width: 620px; font: italic 500 22px/32px 'Cormorant Garamond', Georgia, serif; }
+  .intro + .intro { margin-top: 14px; }
+  .when { margin: 14px 0 0; max-width: 560px; font: 500 16px/24px Inter, sans-serif; color: #fbf3e6; }
+  .when strong { color: #f0c987; font-weight: 600; }
 
   main { position: relative; max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
   .card { background: rgba(42,8,8,.7); border: 1px solid #c99a3e; border-radius: 16px; padding: 10px; }
   .card-inner { border: 1px solid rgba(201,154,62,.45); border-radius: 10px; padding: 36px 34px 40px; display: flex; flex-direction: column; gap: 22px; }
   h2 { margin: 0; text-align: center; font: 600 36px/42px 'Cormorant Garamond', Georgia, serif; color: #f0c987; }
   .lbl { display: block; font: 600 12px/16px Inter, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #f0c987; margin-bottom: 8px; }
-  .inp { width: 100%; height: 48px; padding: 0 14px; border: 1px solid #c99a3e; border-radius: 6px; background: #fbf3e6; font: 400 16px/24px Inter, system-ui, sans-serif; color: #4a1010; }
+  .inp { width: 100%; height: 48px; padding: 0 14px; border: 1px solid #c99a3e; border-radius: 6px; background: #ede0c8; font: 400 16px/24px Inter, system-ui, sans-serif; color: #4a1010; }
   .inp:focus { outline: 2px solid #f0c987; outline-offset: 2px; }
-  .inp::placeholder { color: #8f6f5f; }
+  .inp::placeholder { color: #6f5547; }
   select.inp { appearance: none; -webkit-appearance: none; padding-right: 40px; cursor: pointer;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%234a1010' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
     background-repeat: no-repeat; background-position: right 14px center; }
@@ -52,14 +55,19 @@
   fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
   legend { padding: 0; }
   .rads { display: flex; gap: 10px; }
-  .rad { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; height: 48px; border: 1px solid #c99a3e; border-radius: 6px; background: #fbf3e6; font: 500 16px Inter, sans-serif; color: #4a1010; cursor: pointer; }
+  .rad { flex: 1; display: flex; align-items: center; justify-content: center; gap: 10px; height: 48px; border: 1px solid #c99a3e; border-radius: 6px; background: #ede0c8; font: 500 16px Inter, sans-serif; color: #4a1010; cursor: pointer; }
   .rad input { accent-color: #7a1c1c; width: 18px; height: 18px; margin: 0; }
   .submit { margin-top: 8px; height: 56px; border: 0; border-radius: 6px; background: linear-gradient(90deg, #b8862f, #f0c987, #b8862f); color: #2a0808; font: 600 15px/24px Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; cursor: pointer; }
-  .field-err { display: none; margin-top: 6px; font: 500 13px/18px Inter, sans-serif; color: #ffd9a8; }
+  .field-err { display: none; margin-top: 8px; padding-left: 22px; position: relative; font: 600 14px/20px Inter, sans-serif; color: #ffd24a; }
+  .field-err::before { content: "!"; position: absolute; left: 0; top: 1px; width: 16px; height: 16px; border-radius: 50%; background: #ffd24a; color: #2a0808; font: 700 12px/16px Inter, sans-serif; text-align: center; }
+  .field-err.show { display: block; }
+  .inp.invalid, .rads.invalid .rad { border: 2px solid #ffd24a; box-shadow: 0 0 0 3px rgba(255,210,74,.25); }
+  .req { color: #ffd24a; margin-left: 2px; }
+  .note { margin: 0; text-align: center; font: 500 13px/18px Inter, sans-serif; color: #fbf3e6; }
   .submit:disabled { opacity: .65; cursor: not-allowed; }
   .msg { display: none; padding: 16px 20px; border-radius: 8px; text-align: center; font: 500 15px/22px Inter, sans-serif; }
   .msg.success { display: block; background: rgba(240,201,135,.15); border: 1px solid #f0c987; color: #ffffff; }
-  .msg.error { display: block; background: rgba(255,255,255,.08); border: 1px solid rgba(251,243,230,.5); color: #ffffff; }
+  .msg.error { display: block; background: rgba(255,210,74,.14); border: 2px solid #ffd24a; color: #ffd24a; font-weight: 600; }
   .mission { margin: 36px 0 0; text-align: center; font: italic 500 20px/28px 'Cormorant Garamond', serif; }
   .site { margin: 6px 0 0; text-align: center; font: 500 14px/20px Inter, sans-serif; }
 
@@ -92,10 +100,10 @@
   </div>
 
   <section class="hero">
-    <div class="logo-tile"><img src="assets/srmd-logo.png" alt="Shrimad Rajchandra Mission Dharampur"></div>
+    <div class="logo-tile"><img src="assets/sra-logo-light.png" alt="Shrimad Rajchandra Ashram USA"></div>
     <p class="kicker">Receive the grace of</p>
     <h1>Samuhik Pratishtha</h1>
-    <p class="place">Shrimad Rajchandra Ashram, USA</p>
+    <p class="place">at the Shrimad Rajchandra Ashram, USA</p>
 
     <div class="frame-outer">
       <div class="frame-inner">
@@ -108,10 +116,12 @@
       <span style="background:linear-gradient(90deg,#c99a3e,rgba(201,154,62,0))"></span>
     </div>
     <div class="dates">
-      <span class="date-label">Gurudevshri's visit</span>
+      <span class="date-label">Pujya Gurudevshri's visit</span>
       <span class="date-value">April 14 – April 21, 2027</span>
     </div>
-    <p class="intro">We all are eagerly awaiting the divine arrival of Pujya Gurudevshri in the US! There may be a blessed opportunity for Northeast mumukshus to receive the grace of Pratishtha.</p>
+    <p class="when">The Samuhik Pratishtha will be held at the Shrimad Rajchandra Ashram on a day between <strong>Wed, April 14, 2027</strong> and <strong>Wed, April 21, 2027</strong>.</p>
+    <p class="intro">With hearts filled with devotion and gratitude, we eagerly await the divine arrival of Pujya Gurudevshri in the US.</p>
+    <p class="intro">During this time there may be a blessed opportunity for mumukshus across the Northeast to receive the Grace of Pratishtha. For anyone wishing to be a part of this sacred opportunity, please submit the form below.</p>
   </section>
 
   <main>
@@ -119,34 +129,37 @@
       <form class="card-inner" id="pratishtha-form" novalidate>
         <div class="form-head">
           <h2>Pratishtha Request Form</h2>
-          <p class="date-label">Submit request by</p>
+          <p class="date-label">Submit by:</p>
           <p class="date-value">Tuesday, December 22, 2026</p>
         </div>
-        <div><label class="lbl" for="f-name">Full name</label><input id="f-name" class="inp" type="text" autocomplete="name" placeholder="Enter your full name" required></div>
+        <p class="note">All fields marked <span class="req">*</span> are required.</p>
+        <div><label class="lbl" for="f-name">Full name<span class="req">*</span></label><input id="f-name" class="inp" type="text" autocomplete="name" placeholder="Enter your full name" required><div id="f-name-err" class="field-err" role="alert">Please enter your full name.</div></div>
         <div class="row">
-          <div><label class="lbl" for="f-email">Email</label><input id="f-email" class="inp" type="email" autocomplete="email" placeholder="your@email.com" oninput="validateEmail(this)" required><div id="email-error" class="field-err">Please enter a valid email address.</div></div>
-          <div><label class="lbl" for="f-phone">Phone</label><input id="f-phone" class="inp" type="tel" autocomplete="tel" placeholder="(000) 000-0000" maxlength="14" oninput="formatPhone(this)" required></div>
+          <div><label class="lbl" for="f-email">Email<span class="req">*</span></label><input id="f-email" class="inp" type="email" autocomplete="email" placeholder="your@email.com" required><div id="f-email-err" class="field-err" role="alert">Please enter a valid email address, e.g. name@example.com.</div></div>
+          <div><label class="lbl" for="f-phone">Phone<span class="req">*</span></label><input id="f-phone" class="inp" type="tel" autocomplete="tel" placeholder="(000) 000-0000" maxlength="14" oninput="formatPhone(this)" required><div id="f-phone-err" class="field-err" role="alert">Please enter a 10-digit phone number.</div></div>
         </div>
-        <div><label class="lbl" for="f-address">Street address</label><input id="f-address" class="inp" type="text" autocomplete="street-address" placeholder="House / flat no., street name" required></div>
+        <div><label class="lbl" for="f-address">Street address<span class="req">*</span></label><input id="f-address" class="inp" type="text" autocomplete="street-address" placeholder="123 Main St, Apt 4B" required><div id="f-address-err" class="field-err" role="alert">Please enter your street address.</div></div>
         <div class="row row3">
-          <div><label class="lbl" for="f-city">City</label><input id="f-city" class="inp" type="text" autocomplete="address-level2" placeholder="City" required></div>
-          <div><label class="lbl" for="f-state">State</label><input id="f-state" class="inp" type="text" autocomplete="address-level1" placeholder="State" required></div>
-          <div><label class="lbl" for="f-postal">Zip code</label><input id="f-postal" class="inp" type="text" autocomplete="postal-code" inputmode="numeric" placeholder="Zip code" required></div>
+          <div><label class="lbl" for="f-city">City<span class="req">*</span></label><input id="f-city" class="inp" type="text" autocomplete="address-level2" placeholder="City" required><div id="f-city-err" class="field-err" role="alert">Please enter your city.</div></div>
+          <div><label class="lbl" for="f-state">State<span class="req">*</span></label><input id="f-state" class="inp" type="text" autocomplete="address-level1" placeholder="State" required><div id="f-state-err" class="field-err" role="alert">Please enter your state.</div></div>
+          <div><label class="lbl" for="f-postal">Zip code<span class="req">*</span></label><input id="f-postal" class="inp" type="text" autocomplete="postal-code" inputmode="numeric" placeholder="12345" maxlength="10" required><div id="f-postal-err" class="field-err" role="alert">Please enter a 5-digit ZIP code.</div></div>
         </div>
         <div class="row">
           <fieldset>
-            <legend class="lbl">First-time Pratishtha?</legend>
-            <div class="rads">
+            <legend class="lbl">First-time Pratishtha?<span class="req">*</span></legend>
+            <div class="rads" id="f-first">
               <label class="rad"><input type="radio" name="first_time" value="Yes" required>Yes</label>
               <label class="rad"><input type="radio" name="first_time" value="No">No</label>
             </div>
+            <div id="f-first-err" class="field-err" role="alert">Please choose Yes or No.</div>
           </fieldset>
           <div>
-            <label class="lbl" for="f-center">Mission center</label>
+            <label class="lbl" for="f-center">Mission center<span class="req">*</span></label>
             <select id="f-center" class="inp" required>
               <option value="">Choose your center</option>
               <option>Atlanta</option><option>Boston</option><option>Cherry Hill, NJ</option><option>Edison, NJ</option><option>Long Island, NY</option><option>New York, NY - Youth Group</option><option>Newark, DE</option><option>Parsippany, NJ</option><option>Philadelphia, PA</option><option>Princeton, NJ</option><option>Queens, NY</option><option>Rutherford, NJ</option><option>Tampa, FL</option><option>Washington, D.C.</option>
             </select>
+            <div id="f-center-err" class="field-err" role="alert">Please choose your mission center.</div>
           </div>
         </div>
         <button type="submit" class="submit" id="submit-btn">Submit request</button>
@@ -154,18 +167,13 @@
       </form>
     </div>
     <p class="mission">Realise One's True Self and Serve Others Selflessly</p>
-    <p class="site"><a href="https://www.srmd.org">srmd.org</a></p>
   </main>
 </div>
 
 <script>
   var SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxIYahl7xMLLI6mt5OcizOc8NcerVfawRM9CZfLXrJiSy-1xIfCQRE0EysMW-mqNUVTjA/exec";
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  function validateEmail(input) {
-    document.getElementById('email-error').style.display =
-      (input.value.length > 0 && !EMAIL_RE.test(input.value)) ? 'block' : 'none';
-  }
+  var ZIP_RE = /^\d{5}(-\d{4})?$/;
 
   function formatPhone(input) {
     var d = input.value.replace(/\D/g, '').substring(0, 10);
@@ -175,20 +183,65 @@
     else input.value = '';
   }
 
+  // Each rule returns true when the field is OK.
+  var RULES = {
+    'f-name':    function (v) { return v.length > 0; },
+    'f-email':   function (v) { return EMAIL_RE.test(v); },
+    'f-phone':   function (v) { return v.replace(/\D/g, '').length === 10; },
+    'f-address': function (v) { return v.length > 0; },
+    'f-city':    function (v) { return v.length > 0; },
+    'f-state':   function (v) { return v.length > 0; },
+    'f-postal':  function (v) { return ZIP_RE.test(v); },
+    'f-center':  function (v) { return v.length > 0; }
+  };
+
+  function setError(id, bad) {
+    var el = document.getElementById(id), err = document.getElementById(id + '-err');
+    el.classList.toggle('invalid', bad);
+    if (el.setAttribute) el.setAttribute('aria-invalid', bad ? 'true' : 'false');
+    if (err) { err.classList.toggle('show', bad); if (bad) el.setAttribute('aria-describedby', id + '-err'); }
+  }
+  function firstTimeValue() {
+    var r = document.querySelector('input[name="first_time"]:checked');
+    return r ? r.value : '';
+  }
+
+  // Clear a field's error as soon as it is fixed.
+  Object.keys(RULES).forEach(function (id) {
+    var el = document.getElementById(id);
+    var check = function () { if (el.classList.contains('invalid') && RULES[id](el.value.trim())) setError(id, false); };
+    el.addEventListener('input', check); el.addEventListener('change', check);
+  });
+  document.querySelectorAll('input[name="first_time"]').forEach(function (r) {
+    r.addEventListener('change', function () { setError('f-first', false); });
+  });
+
   document.getElementById('pratishtha-form').addEventListener('submit', function (e) {
     e.preventDefault();
     var btn = document.getElementById('submit-btn'), msg = document.getElementById('form-message');
     var val = function (id) { return document.getElementById(id).value.trim(); };
-    var name = val('f-name'), email = val('f-email'), phone = val('f-phone'), address = val('f-address'),
-        city = val('f-city'), state = val('f-state'), postal = val('f-postal'), center = val('f-center');
-    var firstTime = document.querySelector('input[name="first_time"]:checked');
 
-    if (!name || !email || !phone || !address || !city || !state || !postal || !center || !firstTime || !EMAIL_RE.test(email)) {
+    var firstBad = null;
+    Object.keys(RULES).forEach(function (id) {
+      var bad = !RULES[id](val(id));
+      setError(id, bad);
+      if (bad && !firstBad) firstBad = document.getElementById(id);
+    });
+    var ftBad = !firstTimeValue();
+    setError('f-first', ftBad);
+    if (ftBad && !firstBad) firstBad = document.querySelector('input[name="first_time"]');
+
+    if (firstBad) {
       msg.className = 'msg error';
-      msg.textContent = 'Please fill in all required fields before submitting.';
-      if (email && !EMAIL_RE.test(email)) document.getElementById('email-error').style.display = 'block';
+      msg.textContent = 'Please correct the highlighted fields above.';
+      firstBad.focus({ preventScroll: true });
+      firstBad.scrollIntoView({ behavior: 'smooth', block: 'center' });
       return;
     }
+
+    var name = val('f-name'), email = val('f-email'), phone = val('f-phone'), address = val('f-address'),
+        city = val('f-city'), state = val('f-state'), postal = val('f-postal'), center = val('f-center');
+    var firstTime = { value: firstTimeValue() };
 
     btn.disabled = true; btn.textContent = 'Submitting…'; msg.className = 'msg';
 
